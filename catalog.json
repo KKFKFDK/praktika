@@ -1,0 +1,175 @@
+{
+    "tables": [
+        {
+            "name": "departments",
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "INTEGER"
+                },
+                {
+                    "name": "name",
+                    "type": "TEXT"
+                },
+                {
+                    "name": "description",
+                    "type": "TEXT"
+                }
+            ],
+            "rows": 8,
+            "examples": [
+                {
+                    "id": 1,
+                    "name": "Разработка",
+                    "description": "Создание и поддержка программных продуктов"
+                },
+                {
+                    "id": 2,
+                    "name": "Аналитика",
+                    "description": "Анализ данных и подготовка отчётов"
+                },
+                {
+                    "id": 3,
+                    "name": "Тестирование",
+                    "description": "Контроль качества программного обеспечения"
+                },
+                {
+                    "id": 4,
+                    "name": "Инфраструктура",
+                    "description": "Серверы, сети и DevOps"
+                },
+                {
+                    "id": 5,
+                    "name": "Дизайн",
+                    "description": "Интерфейсы и пользовательский опыт"
+                }
+            ]
+        },
+        {
+            "name": "people",
+            "columns": [
+                {
+                    "name": "id",
+                    "type": "INTEGER"
+                },
+                {
+                    "name": "first_name",
+                    "type": "TEXT"
+                },
+                {
+                    "name": "last_name",
+                    "type": "TEXT"
+                },
+                {
+                    "name": "age",
+                    "type": "INTEGER"
+                },
+                {
+                    "name": "city",
+                    "type": "TEXT"
+                },
+                {
+                    "name": "email",
+                    "type": "TEXT"
+                },
+                {
+                    "name": "phone",
+                    "type": "TEXT"
+                },
+                {
+                    "name": "job_title",
+                    "type": "TEXT"
+                },
+                {
+                    "name": "salary_rub",
+                    "type": "INTEGER"
+                },
+                {
+                    "name": "department_id",
+                    "type": "INTEGER"
+                },
+                {
+                    "name": "hire_date",
+                    "type": "TEXT"
+                },
+                {
+                    "name": "is_active",
+                    "type": "INTEGER"
+                }
+            ],
+            "rows": 100,
+            "examples": [
+                {
+                    "id": 1,
+                    "first_name": "Дарья",
+                    "last_name": "Смирнов",
+                    "age": 35,
+                    "city": "Екатеринбург",
+                    "email": "person001@example.com",
+                    "phone": "+1-202-555-0100",
+                    "job_title": "Аналитик данных",
+                    "salary_rub": 75000,
+                    "department_id": 2,
+                    "hire_date": "2017-12-09",
+                    "is_active": 1
+                },
+                {
+                    "id": 2,
+                    "first_name": "Мария",
+                    "last_name": "Алексеев",
+                    "age": 33,
+                    "city": "Екатеринбург",
+                    "email": "person002@example.com",
+                    "phone": "+1-202-555-0101",
+                    "job_title": "Маркетолог",
+                    "salary_rub": 50000,
+                    "department_id": 4,
+                    "hire_date": "2017-01-03",
+                    "is_active": 1
+                },
+                {
+                    "id": 3,
+                    "first_name": "Полина",
+                    "last_name": "Павлов",
+                    "age": 57,
+                    "city": "Новосибирск",
+                    "email": "person003@example.com",
+                    "phone": "+1-202-555-0102",
+                    "job_title": "Python-разработчик",
+                    "salary_rub": 95000,
+                    "department_id": 7,
+                    "hire_date": "2023-04-15",
+                    "is_active": 1
+                },
+                {
+                    "id": 4,
+                    "first_name": "Роман",
+                    "last_name": "Михайлов",
+                    "age": 41,
+                    "city": "Санкт-Петербург",
+                    "email": "person004@example.com",
+                    "phone": "+1-202-555-0103",
+                    "job_title": "Frontend-разработчик",
+                    "salary_rub": 165000,
+                    "department_id": 2,
+                    "hire_date": "2019-04-25",
+                    "is_active": 1
+                },
+                {
+                    "id": 5,
+                    "first_name": "Павел",
+                    "last_name": "Морозов",
+                    "age": 22,
+                    "city": "Тула",
+                    "email": "person005@example.com",
+                    "phone": "+1-202-555-0104",
+                    "job_title": "Маркетолог",
+                    "salary_rub": 80000,
+                    "department_id": 7,
+                    "hire_date": "2026-05-26",
+                    "is_active": 1
+                }
+            ]
+        }
+    ]
+}
